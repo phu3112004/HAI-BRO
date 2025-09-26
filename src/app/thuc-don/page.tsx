@@ -14,7 +14,7 @@ export default function MenuPage() {
 
   useEffect(() => {
     const fetchData = async () => {
-      let { data, error } = await supabase.from("drinks").select("*");
+      const { data, error } = await supabase.from("drinks").select("*");
       if (error) {
         console.error(error);
       } else {
